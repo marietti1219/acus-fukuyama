@@ -48,7 +48,7 @@ TARGET_DIR = "column"
 
 # --all 指定時（全ファイルデプロイ）の除外設定
 ALL_IGNORE_DIRS = {".git", ".github", ".vscode", "node_modules", ".venv",
-                   "__pycache__", ".ssh", "scripts"}
+                   "__pycache__", ".ssh", "scripts", "cache"}
 ALL_IGNORE_NAMES = {"upload_sftp.py", ".DS_Store", "desktop.ini", "Thumbs.db",
                     ".env", ".env.example", ".gitignore",
                     "package.json", "package-lock.json", "README.md", "article.html",

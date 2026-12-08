@@ -3,7 +3,7 @@
  * scripts/build-columns.mjs
  * microCMS の全記事を静的 HTML として生成する
  *   - column/{id}/index.html  … 個別記事ページ
- *   - column/index.html       … 一覧ページ（静的カード＋クライアントサイドフィルタ）
+ * 一覧ページ（column/index.php）はPHPでサーバー側出力しており、このスクリプトの対象外。
  * 実行: node scripts/build-columns.mjs  /  npm run build:columns
  */
 
@@ -361,7 +361,7 @@ async function main() {
     generated++;
   }
 
-  console.log(`\n完了: 記事 ${generated} ページを生成しました。（column/index.html は動的フェッチのため再生成をスキップ）`);
+  console.log(`\n完了: 記事 ${generated} ページを生成しました。`);
 }
 
 main().catch(e => { console.error(e.message); process.exit(1); });

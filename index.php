@@ -1,3 +1,8 @@
+<?php
+require_once __DIR__ . '/includes/microcms.php';
+$topColumnData = microcms_fetch_articles('id,title,publishedAt,thumbnail,category', 5);
+$topColumnArticles = $topColumnData['contents'];
+?>
 <!DOCTYPE html>
 <html lang="ja"><head>
   <meta charset="UTF-8">
@@ -602,6 +607,42 @@
         grid-template-columns: 1fr;
       }
     }
+
+    /* ===== Column (新着コラム) ===== */
+    .col-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px 24px;
+    }
+    @media (max-width: 900px) {
+      .col-grid { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
+    }
+    @media (max-width: 560px) {
+      .col-grid { grid-template-columns: 1fr; gap: 24px; }
+    }
+    .col-card { text-decoration: none; color: inherit; display: block; overflow: hidden; }
+    .col-card-thumb {
+      width: 100%; height: 160px; object-fit: cover; display: block;
+      margin-bottom: 12px; background: var(--cream); overflow: hidden; border-radius: 6px;
+    }
+    .col-card-thumb-ph {
+      width: 100%; aspect-ratio: 16 / 9; background: var(--cream);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 12px; border-radius: 6px;
+    }
+    .col-card-thumb-ph span { font-size: 10px; letter-spacing: .3em; color: rgba(107,101,96,.5); text-transform: uppercase; }
+    .col-card-meta { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+    .col-tag {
+      font-size: 10px; font-weight: 400; letter-spacing: .1em; color: var(--accent);
+      border: 1px solid var(--accent); padding: 3px 10px; border-radius: 1px;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .col-date { font-size: 11px; letter-spacing: .08em; color: var(--sub); }
+    .col-title {
+      font-size: 14px; font-weight: 400; letter-spacing: .04em;
+      line-height: 1.7; color: var(--text); transition: color .2s;
+    }
+    .col-card:hover .col-title { color: var(--accent); }
   </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BJNHNDB2DZ"></script>
@@ -919,6 +960,45 @@
     </div>
   </div>
 </section>
+
+<!-- COLUMN -->
+<?php if ($topColumnArticles): ?>
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow">Column</span>
+    <h2 class="sec-title">新着コラム</h2>
+    <div class="col-grid" style="margin-top:32px;">
+<?php foreach ($topColumnArticles as $topArticle):
+        $topCats  = microcms_norm_categories($topArticle['category'] ?? null);
+        $topThumb = $topArticle['thumbnail']['url'] ?? null;
+        $topDate  = $topArticle['publishedAt'] ?? '';
+        $topId    = htmlspecialchars($topArticle['id'] ?? '', ENT_QUOTES, 'UTF-8');
+        $topTitle = htmlspecialchars($topArticle['title'] ?? '', ENT_QUOTES, 'UTF-8');
+?>
+      <a class="col-card" href="column/<?= $topId ?>/">
+<?php if ($topThumb): ?>
+        <img class="col-card-thumb" src="<?= htmlspecialchars($topThumb, ENT_QUOTES, 'UTF-8') ?>?w=400" alt="<?= $topTitle ?>" loading="lazy">
+<?php else: ?>
+        <div class="col-card-thumb-ph"><span>Column</span></div>
+<?php endif; ?>
+        <div class="col-card-meta">
+<?php foreach ($topCats as $topCat): ?>
+          <span class="col-tag"><?= htmlspecialchars($topCat, ENT_QUOTES, 'UTF-8') ?></span>
+<?php endforeach; ?>
+<?php if ($topDate): ?>
+          <span class="col-date"><?= htmlspecialchars(microcms_format_date_dot($topDate), ENT_QUOTES, 'UTF-8') ?></span>
+<?php endif; ?>
+        </div>
+        <p class="col-title"><?= $topTitle ?></p>
+      </a>
+<?php endforeach; ?>
+    </div>
+    <div style="margin-top:24px; text-align:right;">
+      <a href="column/" style="font-size:12px; color:var(--accent); border-bottom:1px solid var(--accent-l); padding-bottom:2px;">コラム一覧を見る →</a>
+    </div>
+  </div>
+</section>
+<?php endif; ?>
 
 <!-- CTA BAND -->
 <div class="cta-band">

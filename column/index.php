@@ -1,3 +1,18 @@
+<?php
+require_once __DIR__ . '/../includes/microcms.php';
+
+$microcmsData = microcms_fetch_articles();
+$columnArticles = $microcmsData['contents'];
+
+$columnCategories = [];
+foreach ($columnArticles as $columnArticle) {
+    foreach (microcms_norm_categories($columnArticle['category'] ?? null) as $cat) {
+        if (!in_array($cat, $columnCategories, true)) {
+            $columnCategories[] = $cat;
+        }
+    }
+}
+?>
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -144,7 +159,6 @@
     gtag('config', 'G-BJNHNDB2DZ');
   </script>
   <link rel="canonical" href="https://acus-fukuyama.com/column/">
-  <meta name="microcms-api-key" content="wT9d8hwXj4s7ZTPdVI6bwcE7QDEkZ0ygpAw8">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="鍼灸サロンAcus">
   <meta property="og:locale" content="ja_JP">
@@ -207,7 +221,7 @@
       <a href="../index.php">トップ</a>
       <a href="../menu.php">メニュー・料金</a>
       <a href="../staff.php">スタッフ</a>
-      <a href="index.html" class="active">コラム</a>
+      <a href="index.php" class="active">コラム</a>
       <a href="../access.php">アクセス</a>
       <a href="../faq.php">よくある質問</a>
     </nav>
@@ -226,7 +240,7 @@
     <a href="../index.php" onclick="closeDrawer()">トップ</a>
     <a href="../menu.php" onclick="closeDrawer()">メニュー・料金</a>
     <a href="../staff.php" onclick="closeDrawer()">スタッフ</a>
-    <a href="index.html" onclick="closeDrawer()">コラム</a>
+    <a href="index.php" onclick="closeDrawer()">コラム</a>
     <a href="../access.php" onclick="closeDrawer()">アクセス</a>
     <a href="../faq.php" onclick="closeDrawer()">よくある質問</a>
   </nav>
@@ -248,9 +262,37 @@
   <div class="wrap">
     <div class="col-filter" id="js-filter" role="group" aria-label="カテゴリ絞り込み">
       <button class="col-filter-btn active" data-cat="">すべて</button>
+<?php foreach ($columnCategories as $cat): ?>
+      <button class="col-filter-btn" data-cat="<?= htmlspecialchars($cat, ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($cat, ENT_QUOTES, 'UTF-8') ?></button>
+<?php endforeach; ?>
     </div>
     <div class="col-grid" id="js-grid">
-      <div class="col-state"><span class="col-spinner"></span>読み込み中...</div>
+<?php if (!$columnArticles): ?>
+      <div class="col-state">記事がありません</div>
+<?php else: foreach ($columnArticles as $columnArticle):
+      $artCats  = microcms_norm_categories($columnArticle['category'] ?? null);
+      $artThumb = $columnArticle['thumbnail']['url'] ?? null;
+      $artDate  = $columnArticle['publishedAt'] ?? '';
+      $artId    = htmlspecialchars($columnArticle['id'] ?? '', ENT_QUOTES, 'UTF-8');
+      $artTitle = htmlspecialchars($columnArticle['title'] ?? '', ENT_QUOTES, 'UTF-8');
+?>
+      <a class="col-card" href="<?= $artId ?>/" data-cat="<?= htmlspecialchars(implode(',', $artCats), ENT_QUOTES, 'UTF-8') ?>">
+<?php if ($artThumb): ?>
+        <img class="col-card-thumb" src="<?= htmlspecialchars($artThumb, ENT_QUOTES, 'UTF-8') ?>?w=600" alt="<?= $artTitle ?>" loading="lazy">
+<?php else: ?>
+        <div class="col-card-thumb-ph"><span>Column</span></div>
+<?php endif; ?>
+        <div class="col-card-meta">
+<?php foreach ($artCats as $cat): ?>
+          <span class="col-tag"><?= htmlspecialchars($cat, ENT_QUOTES, 'UTF-8') ?></span>
+<?php endforeach; ?>
+<?php if ($artDate): ?>
+          <span class="col-date"><?= htmlspecialchars(microcms_format_date_dot($artDate), ENT_QUOTES, 'UTF-8') ?></span>
+<?php endif; ?>
+        </div>
+        <p class="col-title"><?= $artTitle ?></p>
+      </a>
+<?php endforeach; endif; ?>
     </div>
   </div>
 </section>
@@ -269,7 +311,7 @@
             <li><a href="../index.php">トップ</a></li>
             <li><a href="../menu.php">メニュー・料金</a></li>
             <li><a href="../staff.php">スタッフ</a></li>
-            <li><a href="index.html">コラム</a></li>
+            <li><a href="index.php">コラム</a></li>
             <li><a href="../access.php">アクセス</a></li>
             <li><a href="../faq.php">よくある質問</a></li>
           </ul>
@@ -302,6 +344,7 @@
 </button>
 
 <script>
+  /* 旧・クライアントサイドfetch処理（PHPサーバー側出力に移行したため無効化。確認後に削除予定）
   const API_KEY  = document.querySelector('meta[name="microcms-api-key"]').content;
   const ENDPOINT = 'https://acusfukuyama.microcms.io/api/v1/colum?orders=-publishedAt&limit=100';
 
@@ -315,19 +358,6 @@
   function fmtDate(iso) {
     const d = new Date(iso);
     return `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`;
-  }
-  function setupFilter() {
-    document.getElementById('js-filter').addEventListener('click', e => {
-      const btn = e.target.closest('.col-filter-btn');
-      if (!btn) return;
-      document.querySelectorAll('.col-filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const cat = btn.dataset.cat;
-      document.querySelectorAll('#js-grid .col-card').forEach(card => {
-        const cs = card.dataset.cat ? card.dataset.cat.split(',') : [];
-        card.style.display = (cat === '' || cs.includes(cat)) ? '' : 'none';
-      });
-    });
   }
   (async () => {
     const grid   = document.getElementById('js-grid');
@@ -365,6 +395,22 @@
       grid.innerHTML = '<div class="col-state">記事を取得できませんでした</div>';
     }
   })();
+  */
+
+  function setupFilter() {
+    document.getElementById('js-filter').addEventListener('click', e => {
+      const btn = e.target.closest('.col-filter-btn');
+      if (!btn) return;
+      document.querySelectorAll('.col-filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.cat;
+      document.querySelectorAll('#js-grid .col-card').forEach(card => {
+        const cs = card.dataset.cat ? card.dataset.cat.split(',') : [];
+        card.style.display = (cat === '' || cs.includes(cat)) ? '' : 'none';
+      });
+    });
+  }
+  setupFilter();
 
   const toggle = document.getElementById('hdr-toggle');
   const drawer = document.getElementById('drawer');
