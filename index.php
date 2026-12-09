@@ -665,7 +665,7 @@ $topColumnArticles = $topColumnData['contents'];
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="鍼灸サロンAcus｜広島県福山市・美容鍼・パーソナル鍼灸">
 <meta name="twitter:description" content="広島県福山市で18年、36,000症例。解剖生理学に基づき、停滞した身体機能を「再起動」する大人のためのパーソナル鍼灸サロン。完全個室・担当者制・予約制。">
-<meta name="twitter:image" content="https://acus-web.com/img/hero.jpg">
+<meta name="twitter:image" content="https://acus-fukuyama.com/img/hero.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -870,7 +870,7 @@ $topColumnArticles = $topColumnData['contents'];
     <span class="eyebrow">The Team</span>
     <h2 class="sec-title">スタッフ紹介</h2>
     <div class="team-grid">
-      <a href="mariko/suzuki_mariko_with_images.html"><img class="team-photo" src="img/team-mariko.jpg" alt="鈴木まりこ 院長"></a>
+      <a href="/mariko/suzuki_mariko_with_images.html"><img class="team-photo" src="img/team-mariko.jpg" alt="鈴木まりこ 院長"></a>
       <div class="team-body">
         <div class="team-name">鈴木まりこ</div>
         <div class="team-role">Acus 代表・院長　／　はり師・きゅう師</div>
@@ -917,7 +917,7 @@ $topColumnArticles = $topColumnData['contents'];
               <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
             </svg>
           </a>
-          <a href="https://acus-web.com/mariko/suzuki_mariko_with_images.html" target="_blank" rel="noopener" class="staff-icon-btn staff-icon-official" aria-label="オフィシャルサイト">
+          <a href="/mariko/suzuki_mariko_with_images.html" target="_blank" rel="noopener" class="staff-icon-btn staff-icon-official" aria-label="オフィシャルサイト">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
               <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
               <line x1="2" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/>
@@ -956,7 +956,7 @@ $topColumnArticles = $topColumnData['contents'];
       </div>
     </div>
     <div style="margin-top:24px; text-align:right;">
-      <a href="staff.html" style="font-size:12px; color:var(--accent); border-bottom:1px solid var(--accent-l); padding-bottom:2px;">スタッフ詳細を見る →</a>
+      <a href="/staff.php" style="font-size:12px; color:var(--accent); border-bottom:1px solid var(--accent-l); padding-bottom:2px;">スタッフ詳細を見る →</a>
     </div>
   </div>
 </section>
@@ -1041,7 +1041,7 @@ $topColumnArticles = $topColumnData['contents'];
         <div class="access-row">
           <span class="access-label">アクセス</span>
           <span class="access-val">
-            <a href="https://acus-web.com/access.html" style="color:var(--accent); border-bottom:1px solid var(--accent-l);">アクセス詳細を見る →</a>
+            <a href="/access.php" style="color:var(--accent); border-bottom:1px solid var(--accent-l);">アクセス詳細を見る →</a>
           </span>
         </div>
       </div>

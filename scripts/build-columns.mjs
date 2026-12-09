@@ -152,14 +152,14 @@ function buildHead({ title, description, canonical, ogType, ogImage, styleBlock 
 function buildHeaderHtml(base, activeLabel) {
   return `<header id="hdr">
   <div class="hdr-in">
-    <a href="${base}index.php" class="hdr-logo"><img src="${base}img/logo.png" alt="鍼灸サロンAcus" width="160" height="46"></a>
+    <a href="/" class="hdr-logo"><img src="${base}img/logo.png" alt="鍼灸サロンAcus" width="160" height="46"></a>
     <nav class="hdr-nav">
-      <a href="${base}index.php">トップ</a>
-      <a href="${base}menu.php">メニュー・料金</a>
-      <a href="${base}staff.php">スタッフ</a>
-      <a href="${base === '../' ? 'index.html' : '../'}"${activeLabel === 'column' ? ' class="active"' : ''}>コラム</a>
-      <a href="${base}access.php">アクセス</a>
-      <a href="${base}faq.php">よくある質問</a>
+      <a href="/">トップ</a>
+      <a href="/menu.php">メニュー・料金</a>
+      <a href="/staff.php">スタッフ</a>
+      <a href="/column/"${activeLabel === 'column' ? ' class="active"' : ''}>コラム</a>
+      <a href="/access.php">アクセス</a>
+      <a href="/faq.php">よくある質問</a>
     </nav>
     <div class="hdr-cta">
       <a href="https://lin.ee/wasvy2y" class="btn-line-h" target="_blank" rel="noopener">
@@ -173,12 +173,12 @@ function buildHeaderHtml(base, activeLabel) {
 </header>
 <div id="drawer">
   <nav class="drw-nav">
-    <a href="${base}index.php" onclick="closeDrawer()">トップ</a>
-    <a href="${base}menu.php" onclick="closeDrawer()">メニュー・料金</a>
-    <a href="${base}staff.php" onclick="closeDrawer()">スタッフ</a>
-    <a href="${base === '../' ? 'index.html' : '../'}" onclick="closeDrawer()">コラム</a>
-    <a href="${base}access.php" onclick="closeDrawer()">アクセス</a>
-    <a href="${base}faq.php" onclick="closeDrawer()">よくある質問</a>
+    <a href="/" onclick="closeDrawer()">トップ</a>
+    <a href="/menu.php" onclick="closeDrawer()">メニュー・料金</a>
+    <a href="/staff.php" onclick="closeDrawer()">スタッフ</a>
+    <a href="/column/" onclick="closeDrawer()">コラム</a>
+    <a href="/access.php" onclick="closeDrawer()">アクセス</a>
+    <a href="/faq.php" onclick="closeDrawer()">よくある質問</a>
   </nav>
   <div class="drw-cta">
     <a href="https://edisone.jp/salonacus/" class="drw-rsv" target="_blank" rel="noopener">オンライン予約</a>
@@ -192,19 +192,19 @@ function buildFooterHtml(base, colLink) {
   <div class="wrap">
     <div class="ftr-in">
       <div>
-        <a href="${base}index.php" class="ftr-logo"><img src="${base}img/logo.png" alt="鍼灸サロンAcus" width="160" height="52"></a>
+        <a href="/" class="ftr-logo"><img src="${base}img/logo.png" alt="鍼灸サロンAcus" width="160" height="52"></a>
         <p class="ftr-addr">美容と眠りの鍼灸サロン<br>〒721-0917<br>広島県福山市春日池6-23</p>
       </div>
       <div class="ftr-cols">
         <div class="ftr-col">
           <h4>Site</h4>
           <ul>
-            <li><a href="${base}index.php">トップ</a></li>
-            <li><a href="${base}menu.php">メニュー・料金</a></li>
-            <li><a href="${base}staff.php">スタッフ</a></li>
-            <li><a href="${colLink}">コラム</a></li>
-            <li><a href="${base}access.php">アクセス</a></li>
-            <li><a href="${base}faq.php">よくある質問</a></li>
+            <li><a href="/">トップ</a></li>
+            <li><a href="/menu.php">メニュー・料金</a></li>
+            <li><a href="/staff.php">スタッフ</a></li>
+            <li><a href="/column/">コラム</a></li>
+            <li><a href="/access.php">アクセス</a></li>
+            <li><a href="/faq.php">よくある質問</a></li>
           </ul>
         </div>
         <div class="ftr-col">
@@ -279,9 +279,9 @@ ${buildHeaderHtml('../../', 'column')}
 <div class="page-hero" style="padding-bottom:40px;">
   <div class="wrap">
     <nav class="breadcrumb" aria-label="パンくずリスト">
-      <a href="../../index.php">トップ</a>
+      <a href="/">トップ</a>
       <span class="sep">›</span>
-      <a href="../">コラム</a>
+      <a href="/column/">コラム</a>
       <span class="sep">›</span>
       <span class="cur">${esc(crumb)}</span>
     </nav>
@@ -316,7 +316,7 @@ ${buildHeaderHtml('../../', 'column')}
   </div>
 </div>
 <div class="art-back">
-  <a href="../">コラム一覧へ戻る</a>
+  <a href="/column/">コラム一覧へ戻る</a>
 </div>
 
 ${buildFooterHtml('../../', '../')}

@@ -12,7 +12,7 @@ function sitemap_lastmod(string $file): string
 }
 
 $static_pages = [
-    ['loc' => 'https://acus-fukuyama.com', 'file' => 'index.php', 'changefreq' => 'monthly', 'priority' => '1.0'],
+    ['loc' => 'https://acus-fukuyama.com/', 'file' => 'index.php', 'changefreq' => 'monthly', 'priority' => '1.0'],
     ['loc' => 'https://acus-fukuyama.com/menu.php', 'file' => 'menu.php', 'changefreq' => 'monthly', 'priority' => '0.9'],
     ['loc' => 'https://acus-fukuyama.com/staff.php', 'file' => 'staff.php', 'changefreq' => 'yearly', 'priority' => '0.7'],
     ['loc' => 'https://acus-fukuyama.com/access.php', 'file' => 'access.php', 'changefreq' => 'yearly', 'priority' => '0.8'],

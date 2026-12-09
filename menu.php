@@ -153,7 +153,7 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "トップ", "item": "https://acus-fukuyama.com/" },
-        { "@type": "ListItem", "position": 2, "name": "メニュー・料金", "item": "https://acus-fukuyama.com/menu.html" }
+        { "@type": "ListItem", "position": 2, "name": "メニュー・料金", "item": "https://acus-fukuyama.com/menu.php" }
       ]
     },
     {

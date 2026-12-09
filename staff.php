@@ -27,7 +27,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="スタッフ紹介 | 鍼灸サロンAcus">
   <meta name="twitter:description" content="代表・鈴木まりこと佐藤かなえ。担当者制で毎回同じスタッフが対応します。">
-  <meta name="twitter:image" content="https://acus-web.com/img/hero.jpg">
+  <meta name="twitter:image" content="https://acus-fukuyama.com/img/hero.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;700&display=swap" rel="stylesheet">
@@ -63,12 +63,12 @@
   "@graph": [
     {
       "@type": "LocalBusiness",
-      "@id": "https://acus-web.com/#business",
+      "@id": "https://acus-fukuyama.com/#business",
       "name": "鍼灸サロンAcus",
       "alternateName": "Acus",
       "description": "広島県福山市の鍼灸サロン。美容鍼・首こり・頭痛・睡眠ケアを完全個室・担当者制で提供、2013年開院。",
-      "url": "https://acus-web.com/",
-      "image": "https://acus-web.com/img/hero.jpg",
+      "url": "https://acus-fukuyama.com/",
+      "image": "https://acus-fukuyama.com/img/hero.jpg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "春日氟6-23",
@@ -93,16 +93,16 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://acus-web.com/#website",
-      "url": "https://acus-web.com/",
+      "@id": "https://acus-fukuyama.com/#website",
+      "url": "https://acus-fukuyama.com/",
       "name": "鍼灸サロンAcus",
       "inLanguage": "ja"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "トップ", "item": "https://acus-web.com/" },
-        { "@type": "ListItem", "position": 2, "name": "スタッフ紹介", "item": "https://acus-web.com/staff.html" }
+        { "@type": "ListItem", "position": 1, "name": "トップ", "item": "https://acus-fukuyama.com/" },
+        { "@type": "ListItem", "position": 2, "name": "スタッフ紹介", "item": "https://acus-fukuyama.com/staff.php" }
       ]
     }
   ]
@@ -114,7 +114,7 @@
   "@type": "HealthAndBeautyBusiness",
   "name": "鍼灸サロンAcus",
   "alternateName": "アキューズ",
-  "url": "https://acus-web.com",
+  "url": "https://acus-fukuyama.com",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "春日池6-23",
@@ -143,7 +143,7 @@
     }
   ],
   "priceRange": "¥¥",
-  "image": "https://acus-web.com/img/hero.jpg",
+  "image": "https://acus-fukuyama.com/img/hero.jpg",
   "sameAs": [
     "https://lin.ee/wasvy2y"
   ]
@@ -167,11 +167,11 @@
   <div class="wrap">
     <div class="staff-grid">
       <div class="r">
-        <a href="mariko/suzuki_mariko_with_images.html">
+        <a href="/mariko/suzuki_mariko_with_images.html">
           <img class="s-photo" src="img/staff1.jpg" alt="鈴木まりこ" loading="lazy">
         </a>
-        <p class="s-name"><a href="mariko/suzuki_mariko_with_images.html" style="color:inherit;text-decoration:none;">鈴木まりこ</a></p>
-        <p style="font-size:12px;letter-spacing:.1em;margin-bottom:10px;"><a href="mariko/suzuki_mariko_with_images.html" style="color:var(--sub);text-decoration:none;">＜鈴木まりこウェブサイトはこちら＞</a></p>
+        <p class="s-name"><a href="/mariko/suzuki_mariko_with_images.html" style="color:inherit;text-decoration:none;">鈴木まりこ</a></p>
+        <p style="font-size:12px;letter-spacing:.1em;margin-bottom:10px;"><a href="/mariko/suzuki_mariko_with_images.html" style="color:var(--sub);text-decoration:none;">＜鈴木まりこウェブサイトはこちら＞</a></p>
         <span class="s-role">Acus 代表 / 院長</span>
         <p class="s-certs">はり師・きゅう師</p>
         <dl class="s-career">

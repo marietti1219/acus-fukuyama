@@ -2,7 +2,7 @@
   <div class="wrap">
     <div class="ftr-in">
       <div>
-        <a href="index.php" class="ftr-logo"><img src="img/logo.png" alt="鍼灸サロンAcus" width="160" height="52"></a>
+        <a href="/" class="ftr-logo"><img src="img/logo.png" alt="鍼灸サロンAcus" width="160" height="52"></a>
         <!-- 眼精疲労対応 修正 -->
         <p class="ftr-addr">眼精疲労・頭痛に特化した鍼灸サロン<br>〒721-0917<br>広島県福山市春日池6-23</p>
       </div>
@@ -10,12 +10,12 @@
         <div class="ftr-col">
           <h4>Site</h4>
           <ul>
-            <li><a href="index.php">トップ</a></li>
-            <li><a href="menu.php">メニュー・料金</a></li>
-            <li><a href="staff.php">スタッフ</a></li>
+            <li><a href="/">トップ</a></li>
+            <li><a href="/menu.php">メニュー・料金</a></li>
+            <li><a href="/staff.php">スタッフ</a></li>
             <li><a href="/column/">コラム</a></li>
-            <li><a href="access.php">アクセス</a></li>
-            <li><a href="faq.php">よくある質問</a></li>
+            <li><a href="/access.php">アクセス</a></li>
+            <li><a href="/faq.php">よくある質問</a></li>
           </ul>
         </div>
         <div class="ftr-col">

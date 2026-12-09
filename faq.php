@@ -27,7 +27,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="よくある質問 | 鍼灸サロンAcus">
   <meta name="twitter:description" content="予約・鍼・お灸・美容鍼についてのよくある質問。初めての方も安心。">
-  <meta name="twitter:image" content="https://acus-web.com/img/hero.jpg">
+  <meta name="twitter:image" content="https://acus-fukuyama.com/img/hero.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;700&display=swap" rel="stylesheet">
@@ -58,12 +58,12 @@
   "@graph": [
     {
       "@type": "LocalBusiness",
-      "@id": "https://acus-web.com/#business",
+      "@id": "https://acus-fukuyama.com/#business",
       "name": "鍼灸サロンAcus",
       "alternateName": "Acus",
       "description": "広島県福山市の鍼灸サロン。美容鍼・首こり・頭痛・睡眠ケアを完全個室・担当者制で提供。2013年開院。",
-      "url": "https://acus-web.com/",
-      "image": "https://acus-web.com/img/hero.jpg",
+      "url": "https://acus-fukuyama.com/",
+      "image": "https://acus-fukuyama.com/img/hero.jpg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "春日池6-23",
@@ -88,16 +88,16 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://acus-web.com/#website",
-      "url": "https://acus-web.com/",
+      "@id": "https://acus-fukuyama.com/#website",
+      "url": "https://acus-fukuyama.com/",
       "name": "鍼灸サロンAcus",
       "inLanguage": "ja"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "トップ", "item": "https://acus-web.com/" },
-        { "@type": "ListItem", "position": 2, "name": "よくある質問", "item": "https://acus-web.com/faq.html" }
+        { "@type": "ListItem", "position": 1, "name": "トップ", "item": "https://acus-fukuyama.com/" },
+        { "@type": "ListItem", "position": 2, "name": "よくある質問", "item": "https://acus-fukuyama.com/faq.php" }
       ]
     }
   ]
@@ -109,7 +109,7 @@
   "@type": "HealthAndBeautyBusiness",
   "name": "鍼灸サロンAcus",
   "alternateName": "アキューズ",
-  "url": "https://acus-web.com",
+  "url": "https://acus-fukuyama.com",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "春日池6-23",
@@ -138,7 +138,7 @@
     }
   ],
   "priceRange": "¥¥",
-  "image": "https://acus-web.com/img/hero.jpg",
+  "image": "https://acus-fukuyama.com/img/hero.jpg",
   "sameAs": [
     "https://lin.ee/wasvy2y"
   ]
