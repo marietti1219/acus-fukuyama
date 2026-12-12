@@ -61,7 +61,7 @@
       "@id": "https://acus-fukuyama.com/#business",
       "name": "鍼灸サロンAcus",
       "alternateName": "Acus",
-      "description": "広島県福山市の鍼灸サロン。美容鍼・首こり・頭痛・睡眠ケアを完全個室・担当者制で提供。2013年開院。",
+      "description": "福山市春日池の鍼灸サロン。お顔・頭の鍼（美容鍼を含む）とからだの鍼を、完全個室・担当者制・完全予約制で提供しています。2013年開院。",
       "url": "https://acus-fukuyama.com/",
       "image": "https://acus-fukuyama.com/img/hero.jpg",
       "address": {
@@ -185,7 +185,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-btn"><span class="faq-q">キャンセル料はかかりますか？</span><span class="faq-cross"></span></button>
-        <div class="faq-a">前日のキャンセルは一律¥1,100（税込）、当日キャンセル・無断キャンセルは一律¥2,200（税込）が発生いたします。天災・ひろしまCDCによる感染症警報が発令されたものはこれに該当しません。</div>
+        <div class="faq-a">前日までのキャンセル・変更は無料です。当日のキャンセルは、7日以内に振替のご予約をいただければ無料、振替がない場合は2,200円（税込）を頂戴します。無断キャンセルは予約施術料の50%です。予約時間を15分過ぎてもご来店がない場合は、当日キャンセルの扱いとなります。天災や、ひろしまCDCによる感染症警報が発令されている場合は対象外です。</div>
       </div>
     </div>
 
@@ -197,7 +197,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-btn"><span class="faq-q">使用する鍼で感染することはありませんか？</span><span class="faq-cross"></span></button>
-        <div class="faq-a">使用する鍼は全て使い捨て（ディスポーザブル）です。国内製品で最高品質の鍼を使用していますので、感染の心配はございません。</div>
+        <div class="faq-a">鍼はすべて使い捨て（ディスポーザブル）の国内製品を使っています。一度使った鍼を再び使うことはありません。</div>
       </div>
       <div class="faq-item">
         <button class="faq-btn"><span class="faq-q">鍼をすると出血や内出血をしますか？</span><span class="faq-cross"></span></button>
@@ -209,7 +209,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-btn"><span class="faq-q">風邪症状があるのですが鍼灸治療は受けられますか？</span><span class="faq-cross"></span></button>
-        <div class="faq-a">症状が新型コロナウイルスやインフルエンザなどウイルス感染によるものとわかっている場合は、隔離期間中のご来院はお控えください。免疫を高める鍼灸治療を定期的に受けることで、風邪をひかない体づくりにもご活用ください。</div>
+        <div class="faq-a">発熱がある場合や、インフルエンザ・新型コロナウイルスなどの感染が分かっている場合は、施術をお控えください。症状が落ち着いてからのご予約をお願いします。迷う場合はLINEでご相談ください。</div>
       </div>
     </div>
 
@@ -217,7 +217,7 @@
       <p class="faq-group-title">お灸について</p>
       <div class="faq-item">
         <button class="faq-btn"><span class="faq-q">お灸はどんなことにいいですか？</span><span class="faq-cross"></span></button>
-        <div class="faq-a">お灸の熱が体内に伝わると血管が開き血流が改善されます。増血作用・白血球の増加・抗炎症作用など自己治癒力を高める作用があり、特に免疫機能の向上に大きな力を発揮します。</div>
+        <div class="faq-a">お灸は、皮膚をじんわり温める刺激です。Acusでは、冷えを感じやすい部分や、鍼と組み合わせたい部分に使っています。感じ方には個人差がありますので、熱さは都度調整します。</div>
       </div>
       <div class="faq-item">
         <button class="faq-btn"><span class="faq-q">よもぎアレルギーなのですが、お灸は受けられますか？</span><span class="faq-cross"></span></button>
@@ -304,7 +304,7 @@
     {
       "@type": "Question",
       "name": "キャンセル料はかかりますか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "前日のキャンセルは一律¥1,100（税込）、当日キャンセル・無断キャンセルは一律¥2,200（税込）が発生いたします。" }
+      "acceptedAnswer": { "@type": "Answer", "text": "前日までのキャンセル・変更は無料です。当日のキャンセルは、7日以内に振替のご予約をいただければ無料、振替がない場合は2,200円（税込）を頂戴します。無断キャンセルは予約施術料の50%です。" }
     },
     {
       "@type": "Question",
@@ -314,7 +314,7 @@
     {
       "@type": "Question",
       "name": "使用する鍼で感染することはありませんか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "使用する鍼は全て使い捨て（ディスポーザブル）です。感染の心配はございません。" }
+      "acceptedAnswer": { "@type": "Answer", "text": "鍼はすべて使い捨て（ディスポーザブル）の国内製品を使っています。一度使った鍼を再び使うことはありません。" }
     },
     {
       "@type": "Question",

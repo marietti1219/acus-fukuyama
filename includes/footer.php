@@ -3,8 +3,7 @@
     <div class="ftr-in">
       <div>
         <a href="/" class="ftr-logo"><img src="img/logo.png" alt="鍼灸サロンAcus" width="160" height="52"></a>
-        <!-- 眼精疲労対応 修正 -->
-        <p class="ftr-addr">眼精疲労・頭痛に特化した鍼灸サロン<br>〒721-0917<br>広島県福山市春日池6-23</p>
+        <p class="ftr-addr">完全予約制・個室の鍼灸サロン<br>〒721-0917<br>広島県福山市春日池6-23</p>
       </div>
       <div class="ftr-cols">
         <div class="ftr-col">

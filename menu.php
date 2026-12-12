@@ -165,9 +165,9 @@
         "@type": "OfferCatalog",
         "name": "施術メニュー",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "お顔・頭の鍼（眼精疲労・頭痛・美容鍼）" }, "price": "7700", "priceCurrency": "JPY" },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "からだの鍼（腰痛・肩こり・首コリ）" }, "price": "7700", "priceCurrency": "JPY" },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "ハーブピーリング（セルフケア）" }, "price": "7700", "priceCurrency": "JPY" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "お顔・頭の鍼" }, "price": "7700", "priceCurrency": "JPY" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "からだの鍼" }, "price": "7700", "priceCurrency": "JPY" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "ハーブピーリング" }, "price": "7700", "priceCurrency": "JPY" },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "楽トレ" }, "price": "5500", "priceCurrency": "JPY" },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "初回コース" }, "price": "5800", "priceCurrency": "JPY" }
         ]
@@ -237,9 +237,9 @@
     <h2 class="sec-h2 r vis">初回コース</h2>
     <table class="menu-tbl r vis">
       <tbody>
-        <tr><td class="td-name">お顔・頭の鍼（眼精疲労・頭痛・美容鍼）<small class="td-time">カウンセリング・施術　80分</small></td><td class="td-price">5,800円</td></tr>
-        <tr><td class="td-name">からだの鍼（腰痛・肩こり・首コリ）<small class="td-time">カウンセリング・施術　80分</small></td><td class="td-price">5,800円</td></tr>
-        <tr><td class="td-name">ハーブピーリング（セルフケア）<small class="td-time">カウンセリング・施術　60分</small></td><td class="td-price">5,800円</td></tr>
+        <tr><td class="td-name">【初回】お顔・頭の鍼<small class="td-time">目のまわり・こめかみ・顎・頭・お顔に鍼をします。美容鍼もこのメニューです。</small><small class="td-time">カウンセリング・施術　80分</small></td><td class="td-price">5,800円</td></tr>
+        <tr><td class="td-name">【初回】からだの鍼<small class="td-time">首・肩・背中・腰など、からだに鍼をします。</small><small class="td-time">カウンセリング・施術　80分</small></td><td class="td-price">5,800円</td></tr>
+        <tr><td class="td-name">【初回】ハーブピーリング（セルフ）<small class="td-time">カウンセリング・施術　60分</small></td><td class="td-price">5,800円</td></tr>
       </tbody>
     </table>
 
@@ -247,9 +247,9 @@
     <h2 class="sec-h2 r vis">基本メニュー（2回目以降）</h2>
     <table class="menu-tbl r vis">
       <tbody>
-        <tr><td class="td-name">お顔・頭の鍼（眼精疲労・頭痛・美容鍼）<small class="td-time">45分</small></td><td class="td-price">7,700円</td></tr>
-        <tr><td class="td-name">からだの鍼（腰痛・肩こり・首コリ）<small class="td-time">45分</small></td><td class="td-price">7,700円</td></tr>
-        <tr><td class="td-name">ハーブピーリング（セルフケア）<small class="td-time">45分</small></td><td class="td-price">7,700円</td></tr>
+        <tr><td class="td-name">お顔・頭の鍼<small class="td-time">45分</small></td><td class="td-price">7,700円</td></tr>
+        <tr><td class="td-name">からだの鍼<small class="td-time">45分</small></td><td class="td-price">7,700円</td></tr>
+        <tr><td class="td-name">ハーブピーリング<small class="td-time">45分</small></td><td class="td-price">7,700円</td></tr>
         <tr><td class="td-name">楽トレ<small class="td-time">45分</small></td><td class="td-price">5,500円</td></tr>
       </tbody>
     </table>
@@ -258,9 +258,9 @@
     <h2 class="sec-h2 r">セットメニュー</h2>
     <table class="menu-tbl r">
       <tbody>
-        <tr><td class="td-name">全身の鍼【からだとお顔】<small class="td-time">80分</small></td><td class="td-price">11,500円</td></tr>
-        <tr><td class="td-name">お顔の鍼 ＋ ハーブピーリング<small class="td-time">90分</small></td><td class="td-price">12,800円</td></tr>
-        <tr><td class="td-name">お顔の鍼 ＋ 楽トレ<small class="td-time">90分</small></td><td class="td-price">8,800円</td></tr>
+        <tr><td class="td-name">全身の鍼【からだとお顔】<small class="td-time">1時間40分</small></td><td class="td-price">11,500円</td></tr>
+        <tr><td class="td-name">お顔・頭の鍼＋ハーブピーリング<small class="td-time">1時間50分</small></td><td class="td-price">12,800円</td></tr>
+        <tr><td class="td-name">お顔・頭の鍼＋楽トレ<small class="td-time">1時間20分</small></td><td class="td-price">8,800円</td></tr>
       </tbody>
     </table>
 

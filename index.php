@@ -7,8 +7,8 @@ $topColumnArticles = $topColumnData['contents'];
 <html lang="ja"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>鍼灸サロンAcus｜福山市の眼精疲労・スマホ疲れ・頭痛専門の鍼灸院</title>
-  <meta name="description" content="スマホ・PC・タブレット・車の運転による眼精疲労・頭痛・首こりに特化した福山市の鍼灸院。完全個室・完全予約制。2013年開院、地域密着の伴走型鍼灸サロンAcus。">
+  <title>鍼灸サロンAcus｜福山市春日池｜完全予約制・個室の鍼灸サロン</title>
+  <meta name="description" content="夕方、眉間に力が入ってる。気づけばこめかみを押してる。鍼灸サロンAcusは、目のまわりから、こめかみ・顎・首まで鍼をする福山市春日池の鍼灸サロンです。完全個室・担当者制・完全予約制。">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -656,15 +656,15 @@ $topColumnArticles = $topColumnData['contents'];
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="鍼灸サロンAcus">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:title" content="鍼灸サロンAcus｜広島県福山市・美容鍼・パーソナル鍼灸">
-<meta property="og:description" content="広島県福山市で18年、36,000症例。解剖生理学に基づき、停滞した身体機能を「再起動」する大人のためのパーソナル鍼灸サロン。完全個室・担当者制・予約制。">
+<meta property="og:title" content="鍼灸サロンAcus｜福山市春日池｜完全予約制・個室の鍼灸サロン">
+<meta property="og:description" content="夕方、眉間に力が入ってる。気づけばこめかみを押してる。鍼灸サロンAcusは、目のまわりから、こめかみ・顎・首まで鍼をする福山市春日池の鍼灸サロンです。完全個室・担当者制・完全予約制。">
 <meta property="og:url" content="https://acus-fukuyama.com/">
 <meta property="og:image" content="https://acus-fukuyama.com/img/hero.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="鍼灸サロンAcus｜広島県福山市・美容鍼・パーソナル鍼灸">
-<meta name="twitter:description" content="広島県福山市で18年、36,000症例。解剖生理学に基づき、停滞した身体機能を「再起動」する大人のためのパーソナル鍼灸サロン。完全個室・担当者制・予約制。">
+<meta name="twitter:title" content="鍼灸サロンAcus｜福山市春日池｜完全予約制・個室の鍼灸サロン">
+<meta name="twitter:description" content="夕方、眉間に力が入ってる。気づけばこめかみを押してる。鍼灸サロンAcusは、目のまわりから、こめかみ・顎・首まで鍼をする福山市春日池の鍼灸サロンです。完全個室・担当者制・完全予約制。">
 <meta name="twitter:image" content="https://acus-fukuyama.com/img/hero.jpg">
 <script type="application/ld+json">
 {
@@ -715,14 +715,15 @@ $topColumnArticles = $topColumnData['contents'];
 
 <!-- 1. HERO -->
 <section class="hero">
-  <img class="hero-img" src="img/hero-treatment.jpg" alt="鍼灸サロンAcus 眼精疲労・頭痛 施術イメージ">
+  <img class="hero-img" src="img/hero-treatment.jpg" alt="鍼灸サロンAcus 施術風景">
   <div class="hero-overlay"></div>
   <div class="hero-body-outer">
     <div class="wrap">
       <div class="hero-body" style="position:relative; bottom:auto; padding:0;">
         <p class="hero-eyebrow">広島県福山市</p>
         <h1 class="hero-h1">鍼灸サロン Acus</h1>
-        <p class="hero-catch">眼精疲労・首肩コリ・美容鍼</p>
+        <p class="hero-catch">夕方、眉間に力が入ってる。<br>気づけば、こめかみを押してる。</p>
+        <p class="hero-tagline">目のまわりから、こめかみ・顎・首まで鍼をする鍼灸サロンです。</p>
         <div class="hero-labels">
           <span class="hero-label">完全個室</span>
           <span class="hero-label">担当者制</span>
@@ -789,16 +790,15 @@ $topColumnArticles = $topColumnData['contents'];
           <img class="value-img" src="img/value-beauty-acupuncture.jpg" alt="美容鍼 電気鍼施術">
         </picture>
         <div class="value-body">
-          <div class="value-title-row"><span class="value-num">01</span><strong>本気のエイジングケアと美容鍼</strong></div>
-          <p>ボトックスやヒアルロン酸など、美容医療でしっかりケアをしている方ほど、美容鍼との相性が良いです。せっかく整えたお肌やお顔も、表情筋のこわばりで見た目の印象は大きく変わります。筋肉は、使わないでいると細く硬くなります。Acusの美容鍼はお悩みに合わせて表情筋や咀嚼筋を使いやすく・動かしやすくするのが特徴です。美容医療と鍼灸は役割が異なるため、どちらかではなく、両方を取り入れている方が多いです。</p>
+          <div class="value-title-row"><span class="value-num">01</span><strong>目のまわりから、こめかみ・顎・首まで</strong></div>
+          <p>スマホやPCの画面を長く見る生活では、目のまわりだけでなく、こめかみ・顎・後頭部・首の筋肉にも力が入り続けていることがあります。Acusでは、目のまわりから首まで、つながりを見ながら鍼をする部位を決めています。</p>
         </div>
       </div>
       <div class="value-item">
         <img class="value-img" src="img/salon-exterior-night.jpg" alt="完全個室 プライベート空間">
         <div class="value-body">
-          <!-- 眼精疲労対応 修正 -->
-          <div class="value-title-row"><span class="value-num">02</span><strong>目の疲れを、首・肩・姿勢まで診るから</strong></div>
-          <p>スマホ・PC・長時間の運転による眼精疲労は、目の疲れだけでなく、首・肩・後頭部・こめかみの筋肉の緊張としてあらわれることがあります。姿勢の崩れが目の疲れを悪化させているケースも少なくありません。目の周囲だけでなく、こめかみ・顎・後頭部・首まで含めてアプローチするのがAcusの眼精疲労施術の特徴です。マッサージでは届かない深い筋層に、鍼でアプローチします。</p>
+          <div class="value-title-row"><span class="value-num">02</span><strong>話をうかがい、一緒に考えながら進めます</strong></div>
+          <p>どこに相談すればいいか分からないことも、まず話をうかがうところから始めます。いまの状態をどう見ているか、鍼でできること・できないことを、その都度ことばにしてお伝えします。病院での検査が必要だと考えたときは、受診をおすすめします。</p>
         </div>
       </div>
       <div class="value-item">
@@ -807,8 +807,14 @@ $topColumnArticles = $topColumnData['contents'];
           <img class="value-img" src="img/treatment-room.jpg" alt="施術ルーム">
         </picture>
         <div class="value-body">
-          <div class="value-title-row"><span class="value-num">03</span><strong>「痛みをゼロにする」その先まで伴走します</strong></div>
-          <p>元フィットネスインストラクターの知識と経験を活かし、不調や痛みから回復した後のフェーズにも対応しています。痛みが出ない体づくり、より良いパフォーマンスの発揮。「治った」で終わりにせず、その先の生活まで一緒に考えていきます。</p>
+          <div class="value-title-row"><span class="value-num">03</span><strong>施術のあとの、体の動かし方まで</strong></div>
+          <p>元フィットネスインストラクターの知識と経験を活かし、施術のあと、日常でどう体を動かしていくかまで一緒に考えます。</p>
+        </div>
+      </div>
+      <div class="value-item">
+        <div class="value-body">
+          <div class="value-title-row"><span class="value-num">04</span><strong>お顔の鍼（美容鍼）も、同じ考え方で</strong></div>
+          <p>表情筋や咀嚼筋は、目のまわりやこめかみの筋肉とつながっています。Acusのお顔の鍼は、顔の筋肉を動かしやすくすることを目的にしています。美容医療とは役割が異なるため、両方を取り入れている方も多いです。</p>
         </div>
       </div>
     </div>
@@ -876,7 +882,7 @@ $topColumnArticles = $topColumnData['contents'];
         <div class="team-role">Acus 代表・院長　／　はり師・きゅう師</div>
         <p class="team-msg">「お顔もメンタルも体の一部」という信念のもと、福山の地で生活の質と、パフォーマンス向上をサポートします。</p>
         <p class="team-bio">
-          得意分野は頭痛と美容鍼。フィットネスと鍼灸、両方の知識から体にアプローチします。
+          お顔・頭の鍼と、からだの鍼を担当しています。フィットネスと鍼灸、両方の知識から体にアプローチします。
         </p>
         <dl class="team-career">
           <div class="career-row">
