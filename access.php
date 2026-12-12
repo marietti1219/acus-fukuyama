@@ -55,7 +55,7 @@
       "@id": "https://acus-fukuyama.com/#business",
       "name": "鍼灸サロンAcus",
       "alternateName": "Acus",
-      "description": "広島県福山市の鍼灸サロン。美容鍼・首こり・頭痛・睡眠ケアを完全個室・担当者制で提供、2013年開院。",
+      "description": "福山市春日池の鍼灸サロン。お顔・頭の鍼（美容鍼を含む）とからだの鍼を、完全個室・担当者制・完全予約制で提供しています。2013年開院。",
       "url": "https://acus-fukuyama.com/",
       "image": "https://acus-fukuyama.com/img/hero.jpg",
       "address": {

@@ -19,7 +19,7 @@ foreach ($columnArticles as $columnArticle) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>コラム｜鍼灸サロンAcus｜広島県福山市</title>
-  <meta name="description" content="鍼灸サロンAcusのコラム。首こり・頭痛、美容鍼、鍼灸についての情報など、お役立ち情報をお届けします。広島県福山市の鍼灸サロン。">
+  <meta name="description" content="鍼灸サロンAcusのコラム。体のしくみや日々のセルフケアについて、鍼灸師がお届けします。福山市春日池。">
   <link rel="icon" type="image/png" href="../img/favicon.png">
   <link rel="apple-touch-icon" href="../img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -163,12 +163,12 @@ foreach ($columnArticles as $columnArticle) {
   <meta property="og:site_name" content="鍼灸サロンAcus">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="コラム｜鍼灸サロンAcus｜広島県福山市">
-  <meta property="og:description" content="鍼灸サロンAcusのコラム。首こり・頭痛、美容鍼、鍼灸についての情報など、お役立ち情報をお届けします。広島県福山市の鍼灸サロン。">
+  <meta property="og:description" content="鍼灸サロンAcusのコラム。体のしくみや日々のセルフケアについて、鍼灸師がお届けします。福山市春日池。">
   <meta property="og:url" content="https://acus-fukuyama.com/column/">
   <meta property="og:image" content="https://acus-fukuyama.com/img/hero.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="コラム｜鍼灸サロンAcus｜広島県福山市">
-  <meta name="twitter:description" content="鍼灸サロンAcusのコラム。首こり・頭痛、美容鍼、鍼灸についての情報など、お役立ち情報をお届けします。広島県福山市の鍼灸サロン。">
+  <meta name="twitter:description" content="鍼灸サロンAcusのコラム。体のしくみや日々のセルフケアについて、鍼灸師がお届けします。福山市春日池。">
   <meta name="twitter:image" content="https://acus-fukuyama.com/img/hero.jpg">
   <script type="application/ld+json">
 {
