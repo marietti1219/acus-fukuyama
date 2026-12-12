@@ -940,7 +940,7 @@ $topColumnArticles = $topColumnData['contents'];
         <div class="team-name">佐藤かなえ</div>
         <div class="team-role">鍼灸師　／　はり師・きゅう師　／　JSTAスポーツアロマトレーナー</div>
         <p class="team-bio">
-          美容鍼・産前産後ケア・睡眠ケアを得意とする鍼灸師。毎回の体調に合わせて施術内容を変えながら、お客様の快適な日常をサポートしています。
+          お顔の鍼（美容鍼）・産前産後・睡眠のケアを担当する鍼灸師。毎回の体調に合わせて施術内容を変えながら、お客様の快適な日常をサポートしています。
         </p>
         <div class="staff-icons">
           <a href="https://www.instagram.com/kanae.harikyu/" target="_blank" rel="noopener" class="staff-icon-btn" aria-label="Instagram">

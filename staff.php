@@ -12,7 +12,7 @@
     gtag('config', 'G-BJNHNDB2DZ');
   </script>
   <title>スタッフ紹介｜鍼灸サロンAcus｜福山市の鍼灸サロン</title>
-  <meta name="description" content="鍼灸サロンAcusのスタッフ紹介。代表・鈴木まりこ（頭痛・首こり・美容鍼）と佐藤かなえ（美容鍼・産前産後・睡眠ケア）。担当者制で毎回同じスタッフが対応。">
+  <meta name="description" content="鍼灸サロンAcusのスタッフ紹介。福山市春日池・完全個室・担当者制・完全予約制。">
   <meta name="google-site-verification" content="dm0UX3Rk90EE_xkQB9pZtgbB06HR-o8TZzA9hxKGEm0">
   <link rel="canonical" href="https://acus-fukuyama.com/staff.php">
   <link rel="icon" type="image/png" href="img/favicon.png">
@@ -179,10 +179,10 @@
           <dd>2000年〜 フィットネスクラブで水泳・エアロビクス・健康運動実践指導者としてトレーニング指導<br>
           2005年　はり師・きゅう師取得。鍼灸整骨院で5年間勤務（3年目より指名数トップ）<br>
           2013年　鍼灸サロンAcus 開院</dd>
-          <dt style="margin-top:14px;">得意な施術</dt>
-          <dd>頭痛・坐骨神経痛・首コリ・美容鍼</dd>
+          <dt style="margin-top:14px;">担当</dt>
+          <dd>お顔・頭の鍼と、からだの鍼を担当しています。</dd>
         </dl>
-        <p class="s-bio">肩が痛い、腰痛がつらい、慢性的に頭痛がある、やる気が出ない、眠れない。お客様のお悩みは人それぞれです。困っている症状を改善するのはもちろんですが、その先の幸せや未来に向かってスタートが切れるよう、最高の休息時間をご提供いたします。</p>
+        <p class="s-bio">お客様が感じていることは人それぞれです。いまの状態をうかがいながら、一緒に考えて施術を進めます。施術のあと、日常でどう体を動かしていくかまで一緒に考えます。</p>
         <a href="https://www.instagram.com/mari_acus/" class="s-ig" target="_blank" rel="noopener">Instagram @mari_acus</a>
       </div>
 
@@ -195,10 +195,10 @@
           <dt>経歴</dt>
           <dd>2017年　はり師・きゅう師取得　鍼灸整骨院勤務<br>
           2019年　独立</dd>
-          <dt style="margin-top:14px;">得意な施術</dt>
-          <dd>美容鍼・産前産後ケア・睡眠ケア・リラクゼーション</dd>
+          <dt style="margin-top:14px;">担当</dt>
+          <dd>お顔の鍼（美容鍼）・産前産後・睡眠のケアを担当しています。</dd>
         </dl>
-        <p class="s-bio">今日は頭が痛い、今日は化粧のりが悪いなど、季節・気候によって身体のしんどさも肌の調子も変わるもの。毎回今の身体や肌の状態をお伺いして、変化があればその都度治療方法を変更・追加していきます。お一人お一人に合った方法を探しながら、楽しく快適な生活のためのお手伝いをさせていただきます。</p>
+        <p class="s-bio">季節や気候によって、身体のしんどさも肌の調子も変わるもの。毎回今の身体や肌の状態をお伺いして、変化があればその都度施術の内容を変更・追加していきます。お一人お一人に合った方法を探しながら、楽しく快適な生活のためのお手伝いをさせていただきます。</p>
         <a href="https://www.instagram.com/kanae.harikyu/" class="s-ig" target="_blank" rel="noopener">Instagram @kanae.harikyu</a>
       </div>
     </div>
@@ -234,7 +234,7 @@
 <div class="staff-cta r">
   <h2>あなたの担当スタッフを選んでみてください</h2>
   <p>
-    LINEでご相談いただければ、症状・ご希望に合わせた<br>
+    LINEでご相談いただければ、ご希望に合わせた<br>
     担当スタッフをご提案することも可能です。
   </p>
   <div class="cta-btns">
