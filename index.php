@@ -890,7 +890,7 @@ $topColumnArticles = $topColumnData['contents'];
             <dd>大阪リゾート＆スポーツ専門学校</dd>
           </div>
           <div class="career-row">
-            <dt>2001〜2023年</dt>
+            <dt>2000年〜</dt>
             <dd>フィットネスインストラクターとして従事（スタジオ・プール・GYM／開業後も並行して継続）</dd>
           </div>
           <div class="career-row">
